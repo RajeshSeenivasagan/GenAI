@@ -3,3 +3,6 @@ pandas
 matplotlib
 jupyterlab
 nltk
+datasets==2.18.0
+huggingface_hub==0.22.2
+lerobot
